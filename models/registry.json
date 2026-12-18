@@ -1,0 +1,32 @@
+{
+  "regions": [
+    "Tropical Africa",
+    "Tropical Asia",
+    "Tropical Australia/Oceania",
+    "Tropical South America"
+  ],
+  "numeric_features": [
+    "Body_Temperature_C",
+    "Heart_Rate_bpm",
+    "Respiratory_Rate",
+    "Rumination_Time_hrs",
+    "Resting_Hours",
+    "Body_Condition_Score",
+    "Milk_Yield_L",
+    "Previous_Week_Avg_Yield",
+    "Feed_Quantity_kg",
+    "Water_Intake_L",
+    "Ambient_Temperature_C",
+    "Parity"
+  ],
+  "categorical_features": [
+    "Breed",
+    "Management_System"
+  ],
+  "models_exported": {
+    "Tropical Africa": "ews_tropical_africa.joblib",
+    "Tropical Asia": "ews_tropical_asia.joblib",
+    "Tropical Australia/Oceania": "ews_tropical_australia_oceania.joblib",
+    "Tropical South America": "ews_tropical_south_america.joblib"
+  }
+}
